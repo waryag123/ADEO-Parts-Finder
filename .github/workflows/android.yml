@@ -23,7 +23,6 @@ jobs:
 
       - name: Extract project
         run: |
-          mkdir project
           ARCHIVE=$(find . -maxdepth 1 -name '*.zip' | head -n 1)
           test -n "$ARCHIVE"
           unzip -q "$ARCHIVE" -d project
